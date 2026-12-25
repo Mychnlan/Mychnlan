@@ -1,86 +1,26 @@
-<div align="center">
+# Milan Heru Nugroho
 
-# ☕ Brewing Code: Milan Heru Nugroho 🍵
+**Backend Developer**
 
-<img src="https://komarev.com/ghpvc/?username=Mychnlan&color=6f4e37&style=flat-square&label=PROFILE+VIEWS" alt="views" />
+I build web applications with PHP and Laravel, focusing on APIs and database-backed workflows. I also build Android projects and am exploring full-stack development with Next.js.
 
-### 🥷 Backend Developer | Problem Solver | Tech Enthusiast
-*Crafting robust systems, one cup of matcha at a time.*
+## Selected Projects
 
----
-</div>
+| Project | Description |
+| --- | --- |
+| [Road Repair Priority System](https://github.com/Mychnlan/dss_road_priority) | Laravel and MySQL application that ranks road repairs using AHP and SAW. |
+| Workshop App | Laravel application for vehicle service bookings, mechanic scheduling, and service progress notifications. |
+| [News Portal](https://github.com/Mychnlan/news-portal) | Laravel news portal with an admin dashboard for managing articles, categories, and tags. |
+| [Take a Pict](https://github.com/Mychnlan/take-a-pict-app) | Remote shutter for an Android phone's camera, controlled from a Garmin Forerunner 165. |
 
-## 🍵 About Me
+## Tech Stack
 
-- 🔭 **Focus:** Currently building personal projects and exploring backend & full-stack development.
-- 🌱 **Learning:** Deep diving into **Next.js** and modern web architecture.
-- 🤝 **Collaboration:** Open to collaborating on meaningful and impactful projects.
-- 💬 **Ask Me About:** Laravel, PHP, Java, and system design basics.
-- ☕ **Fuel:** Powered by high-grade caffeine and ceremonial matcha.
+- **Backend** · PHP, Laravel, Node.js, MySQL
+- **Web** · JavaScript, Next.js, Bootstrap
+- **Mobile and tools** · Java, Android Studio, Git
 
----
+## Contact
 
-## 🛠️ Tech Stack
+Open to collaborating on web and backend projects.
 
-### 🟫 Coffee Roasted (Backend & Languages)
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-</p>
-
-### 🟩 Matcha Blended (Frontend & Tools)
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-> [!TIP]
-> ### 🔧 Workshop App
-> Aplikasi berbasis **Laravel** untuk manajemen booking service kendaraan, notifikasi progres, dan pengelolaan jadwal mekanik secara efisien.
-
-> [!IMPORTANT]
-> ### 📊 SPK Smartroad System
-> Decision Support System menggunakan metode **SAW & AHP** untuk menentukan prioritas perbaikan jalan secara objektif.
-
-> [!NOTE]
-> ### 🌐 News Portal
-> Sistem manajemen berita dinamis dengan fitur SEO-friendly URL (slug) dan dashboard admin yang intuitif.
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mychnlan&theme=gruvbox&layout=compact&hide_border=true" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mychnlan&theme=gruvbox&hide_border=true" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="mailto:milanhn518@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/milanhn518" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>"Code is like coffee; it's better when it's filtered and balanced."</i><br>
-  📅 Last updated: May 2026
-</p>
+[Email](mailto:milanhn518@gmail.com) · [Instagram](https://instagram.com/milanhn518)
