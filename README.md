@@ -4,6 +4,8 @@
 
 I build web applications with PHP and Laravel, focusing on APIs and database-backed workflows. I also build Android projects and am exploring full-stack development with Next.js.
 
+![A cozy coding desk with a laptop, warm lamp, and a steaming matcha mug](assets/cozy-coding-banner.webp)
+
 ## Selected Projects
 
 | Project | Description |
